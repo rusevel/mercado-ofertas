@@ -1,0 +1,20 @@
+# Mercado Ofertas Oficial (@mercado.ofertas.ofc)
+
+> Radar brasileiro de ofertas, descontos reais e achadinhos auditados automaticamente no Mercado Livre com entrega rápida Full. Atualizado em 12/12/2026 às 18:51.
+
+## Páginas Principais
+- [Vitrine Principal de Ofertas](https://rusevel.github.io/mercado-ofertas/): Todas as 120 ofertas ativas e verificadas hoje.
+- [Catálogo Completo em Markdown](https://rusevel.github.io/mercado-ofertas/ofertas.md): Lista estruturada de preços, descontos e links diretos para leitura por agentes de IA.
+- [Maiores Descontos do Dia](https://rusevel.github.io/mercado-ofertas/maiores-descontos/): Ranking das maiores porcentagens de desconto verificadas.
+- [Achadinhos Até R$ 100](https://rusevel.github.io/mercado-ofertas/ate-100-reais/): Seleção de ofertas baratas de compra rápida.
+
+## Categorias Monitoradas
+- [Ofertas de Clima & Eletro](https://rusevel.github.io/mercado-ofertas/categoria/clima-e-eletro/): 23 ofertas verificadas hoje
+- [Ofertas de Tech & Gamers](https://rusevel.github.io/mercado-ofertas/categoria/tech-e-gamers/): 19 ofertas verificadas hoje
+- [Ofertas de Casa & Cozinha](https://rusevel.github.io/mercado-ofertas/categoria/casa-e-cozinha/): 16 ofertas verificadas hoje
+- [Ofertas de Beleza & Saúde](https://rusevel.github.io/mercado-ofertas/categoria/beleza-e-saude/): 16 ofertas verificadas hoje
+- [Ofertas de TV & Áudio](https://rusevel.github.io/mercado-ofertas/categoria/tv-e-audio/): 14 ofertas verificadas hoje
+- [Ofertas de Smartphones](https://rusevel.github.io/mercado-ofertas/categoria/smartphones/): 11 ofertas verificadas hoje
+- [Ofertas de Mercado & Bebidas](https://rusevel.github.io/mercado-ofertas/categoria/mercado-e-bebidas/): 8 ofertas verificadas hoje
+- [Ofertas de Ferramentas & Auto](https://rusevel.github.io/mercado-ofertas/categoria/ferramentas-e-auto/): 7 ofertas verificadas hoje
+- [Ofertas de Moda & Esporte](https://rusevel.github.io/mercado-ofertas/categoria/moda-e-esporte/): 6 ofertas verificadas hoje
